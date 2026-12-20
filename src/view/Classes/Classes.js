@@ -131,15 +131,15 @@ const Classes = () => {
                 </div>
 
                 <div className='classes-subtitle'>
-                    Kids Program Fall Semester 2026
+                    Young Dancers Program Winter Semester 2027
                 </div>
 
                 <div className='classes-text'>
                     <div style={{ fontWeight: 500 }}>Dates:</div>
-                    <div>September 13, 20, 27;</div>
-                    <div>October 04, 25;</div>
-                    <div>November 01, 08, 15, 22, 29;</div>
-                    <div>December 06, 13</div>
+                    <div>January 10, 17, 31;</div>
+                    <div>February 14, 21, 28;</div>
+                    <div>March 07;</div>
+                    <div>Spring Break March 08-April 03;</div>
 
                     <div style={{ fontWeight: 500 }}>Address:</div>
                     <div>St Mary's Kerrisdale 2490 w 37th Ave, Vancouver;</div>
@@ -149,8 +149,8 @@ const Classes = () => {
                     <div>12:00-12:50</div>
 
                     <div style={{ fontWeight: 500 }}>
-                        Tuition: $360/person. Additional siblings $315/person.
-                        Early Bird Prepay By August 31: $315/person
+                        Tuition: $210/person. Additional siblings $185/person.
+                        Early Bird Prepay By December 31: $185/person
                     </div>
 
                     <div>*No refunds</div>
